@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zambo-llamaindex"
+version = "0.1.0"
+description = "Zambo tools for LlamaIndex agents: run real jobs, get a verifiable receipt for every call."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Brennan Zambo" },
+]
+keywords = ["llamaindex", "mcp", "ai-agents", "receipts", "zambo"]
+dependencies = [
+    "llama-index-core",
+    "requests",
+]
+
+[project.urls]
+Homepage = "https://zambo.dev"
+Repository = "https://github.com/zambodotdev/zambo-llamaindex"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zambo_llamaindex"]
